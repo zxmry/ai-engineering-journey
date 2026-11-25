@@ -16,8 +16,8 @@ modern AI work. Each one is small enough to read in a few minutes and run on a l
 | 01 | [Tokenizer](01-tokenizer/) | Text becomes tokens; token count is not word count | ✅ Done |
 | 02 | [Embeddings](02-embeddings/) | Meaning as vectors, cosine similarity | ✅ Done |
 | 03 | [Bigram LM](03-bigram-lm/) | Next-token prediction is the whole game | ✅ Done |
-| 04 | Attention | How tokens look at each other | ⏳ Next |
-| 05 | Tiny GPT | A full transformer trained on a laptop | ⬜ |
+| 04 | [Attention](04-attention/) | How tokens look at each other | ✅ Done |
+| 05 | Tiny GPT | A full transformer trained on a laptop | ⏳ Next |
 | 06 | Sampling | Temperature, top-k, top-p | ⬜ |
 | 07 | Prompting | Zero-shot vs few-shot vs chain-of-thought, scored | ⬜ |
 | 08 | Structured output | JSON extraction with validation and retry | ⬜ |

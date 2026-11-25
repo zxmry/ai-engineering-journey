@@ -10,7 +10,7 @@ Run any project with `uv run <file>.py` (dependencies are declared inside the fi
 - [x] 01-tokenizer — BPE tokenizer from scratch. Shows: text becomes tokens; token count differs from word count.
 - [x] 02-embeddings — Semantic search over sentences. Shows: meaning as vectors, cosine similarity.
 - [x] 03-bigram-lm — Bigram language model. Shows: next-token prediction is the whole game.
-- [ ] 04-attention — Self-attention in numpy with a weight plot. Shows: how tokens look at each other.
+- [x] 04-attention — Self-attention in numpy with a weight plot. Shows: how tokens look at each other.
 - [ ] 05-tiny-gpt — Tiny GPT trained on a small text. Shows: a full transformer trains end to end on a laptop.
 - [ ] 06-sampling — Sampling playground. Shows: temperature, top-k, top-p change output. (Ollama)
 
@@ -36,3 +36,4 @@ Run any project with `uv run <file>.py` (dependencies are declared inside the fi
 2026-11-17 01-tokenizer: byte-level BPE with 60 merges learns words like " the " and "cat " from frequency alone; 2.70 bytes/token, rare words split into many tokens.
 2026-11-19 02-embeddings: PPMI + SVD word vectors (10 numbers each) learned from 20 sentences; all 4 search queries find the right document with zero shared words, where keyword search finds nothing.
 2026-11-22 03-bigram-lm: character bigram table (26 x 26) learned by counting cuts test loss from 3.26 (uniform) to 1.65, perplexity 5.2, and generates word fragments like "the" and "and".
+2026-11-25 04-attention: numpy self-attention with hand-written query/key weights makes "it" attend to "cat" (0.79) and take on its animal features, while random weights point "it" at "sat"; heatmap saved as attention.png.
