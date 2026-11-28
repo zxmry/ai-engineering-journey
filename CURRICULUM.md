@@ -11,7 +11,7 @@ Run any project with `uv run <file>.py` (dependencies are declared inside the fi
 - [x] 02-embeddings — Semantic search over sentences. Shows: meaning as vectors, cosine similarity.
 - [x] 03-bigram-lm — Bigram language model. Shows: next-token prediction is the whole game.
 - [x] 04-attention — Self-attention in numpy with a weight plot. Shows: how tokens look at each other.
-- [ ] 05-tiny-gpt — Tiny GPT trained on a small text. Shows: a full transformer trains end to end on a laptop.
+- [x] 05-tiny-gpt — Tiny GPT trained on a small text. Shows: a full transformer trains end to end on a laptop.
 - [ ] 06-sampling — Sampling playground. Shows: temperature, top-k, top-p change output. (Ollama)
 
 ## Using LLMs (Ollama)
@@ -37,3 +37,4 @@ Run any project with `uv run <file>.py` (dependencies are declared inside the fi
 2026-11-19 02-embeddings: PPMI + SVD word vectors (10 numbers each) learned from 20 sentences; all 4 search queries find the right document with zero shared words, where keyword search finds nothing.
 2026-11-22 03-bigram-lm: character bigram table (26 x 26) learned by counting cuts test loss from 3.26 (uniform) to 1.65, perplexity 5.2, and generates word fragments like "the" and "and".
 2026-11-25 04-attention: numpy self-attention with hand-written query/key weights makes "it" attend to "cat" (0.79) and take on its animal features, while random weights point "it" at "sat"; heatmap saved as attention.png.
+2026-11-28 05-tiny-gpt: a 108k-parameter character GPT (2 blocks, 4 heads) trains on a 3,000-character story in about 10 seconds on CPU, cutting val loss from 3.49 to 1.45 (bigram 1.97) and writing real words like "the fox said".

@@ -17,8 +17,8 @@ modern AI work. Each one is small enough to read in a few minutes and run on a l
 | 02 | [Embeddings](02-embeddings/) | Meaning as vectors, cosine similarity | ✅ Done |
 | 03 | [Bigram LM](03-bigram-lm/) | Next-token prediction is the whole game | ✅ Done |
 | 04 | [Attention](04-attention/) | How tokens look at each other | ✅ Done |
-| 05 | Tiny GPT | A full transformer trained on a laptop | ⏳ Next |
-| 06 | Sampling | Temperature, top-k, top-p | ⬜ |
+| 05 | [Tiny GPT](05-tiny-gpt/) | A full transformer trained on a laptop | ✅ Done |
+| 06 | Sampling | Temperature, top-k, top-p | ⏳ Next |
 | 07 | Prompting | Zero-shot vs few-shot vs chain-of-thought, scored | ⬜ |
 | 08 | Structured output | JSON extraction with validation and retry | ⬜ |
 | 09 | RAG | Answer questions from my notes, with sources | ⬜ |
