@@ -20,8 +20,8 @@ modern AI work. Each one is small enough to read in a few minutes and run on a l
 | 05 | [Tiny GPT](05-tiny-gpt/) | A full transformer trained on a laptop | ✅ Done |
 | 06 | [Sampling](06-sampling/) | Temperature, top-k, top-p | ✅ Done |
 | 07 | [Prompting](07-prompting/) | Zero-shot vs few-shot vs chain-of-thought, scored | ✅ Done |
-| 08 | Structured output | JSON extraction with validation and retry | ⏳ Next |
-| 09 | RAG | Answer questions from my notes, with sources | ⬜ |
+| 08 | [Structured output](08-structured-output/) | JSON extraction with validation and retry | ✅ Done |
+| 09 | RAG | Answer questions from my notes, with sources | ⏳ Next |
 | 10 | Evals | Golden test set and LLM-as-judge | ⬜ |
 | 11 | Tool calling | The model calls Python functions | ⬜ |
 | 12 | Agent loop | Think, act, observe, with no framework | ⬜ |
