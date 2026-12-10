@@ -18,7 +18,7 @@ Run any project with `uv run <file>.py` (dependencies are declared inside the fi
 
 - [x] 07-prompting — Zero-shot vs few-shot vs chain-of-thought on one task, scored.
 - [x] 08-structured-output — JSON extraction with schema validation and retry.
-- [ ] 09-rag — RAG over local notes: chunk, embed, retrieve, answer with sources.
+- [x] 09-rag — RAG over local notes: chunk, embed, retrieve, answer with sources.
 - [ ] 10-evals — Golden test set plus LLM-as-judge. Shows: measure, not vibes.
 - [ ] 11-tool-calling — Model calls Python functions.
 - [ ] 12-agent-loop — Think, act, observe loop without a framework.
@@ -41,3 +41,4 @@ Run any project with `uv run <file>.py` (dependencies are declared inside the fi
 2026-12-01 06-sampling: llama3.2:3b's real next-token odds after "there lived a" (' young' 73.7%) reshaped by hand-written temperature, top-k and top-p; greedy repeats one sentence, T=0.8/top-p=0.9 gives varied sensible stories, T=2.0 drifts into nonsense.
 2026-12-05 07-prompting: on 10 word problems llama3.2:3b scores 0/10 zero-shot and 0/10 few-shot (answer-only examples) but 9/10 with chain-of-thought, at about 82 words and 2 seconds per answer instead of 1 word.
 2026-12-07 08-structured-output: llama3.2:3b order extraction from 6 messy messages gives 0/6 usable JSON when parsed as-is (prose and code fences around it), 6/6 with validate-and-retry at 2 calls each, and 6/6 in one call with schema-constrained decoding.
+2026-12-10 09-rag: on 7 questions about invented workshop notes llama3.2:3b scores 1/7 alone and 6/7 with retrieved chunks; the one miss is a search failure (the right chunk ranked 4th of 13 with top-k 3), and one right answer cites the wrong chunk.

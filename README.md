@@ -21,8 +21,8 @@ modern AI work. Each one is small enough to read in a few minutes and run on a l
 | 06 | [Sampling](06-sampling/) | Temperature, top-k, top-p | ✅ Done |
 | 07 | [Prompting](07-prompting/) | Zero-shot vs few-shot vs chain-of-thought, scored | ✅ Done |
 | 08 | [Structured output](08-structured-output/) | JSON extraction with validation and retry | ✅ Done |
-| 09 | RAG | Answer questions from my notes, with sources | ⏳ Next |
-| 10 | Evals | Golden test set and LLM-as-judge | ⬜ |
+| 09 | [RAG](09-rag/) | Answer questions from my notes, with sources | ✅ Done |
+| 10 | Evals | Golden test set and LLM-as-judge | ⏳ Next |
 | 11 | Tool calling | The model calls Python functions | ⬜ |
 | 12 | Agent loop | Think, act, observe, with no framework | ⬜ |
 | 13 | LoRA | A small trained adapter changes behaviour | ⬜ |
