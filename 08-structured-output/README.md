@@ -46,7 +46,7 @@ the limit.
 
 ## Where this appears in real AI engineering
 Every app that puts LLM output into a database, an API call or a UI needs this. OpenAI "structured
-outputs", Anthropic tool use, Ollama `format` and libraries like Outlines all use constrained decoding.
+outputs", Ollama `format` and libraries like Outlines all use constrained decoding.
 Pydantic or JSON Schema validators do what `validate()` does here, and "send the error back and retry"
 is the standard fallback (the Instructor library is built on it).
 
