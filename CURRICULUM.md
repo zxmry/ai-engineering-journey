@@ -19,7 +19,7 @@ Run any project with `uv run <file>.py` (dependencies are declared inside the fi
 - [x] 07-prompting — Zero-shot vs few-shot vs chain-of-thought on one task, scored.
 - [x] 08-structured-output — JSON extraction with schema validation and retry.
 - [x] 09-rag — RAG over local notes: chunk, embed, retrieve, answer with sources.
-- [ ] 10-evals — Golden test set plus LLM-as-judge. Shows: measure, not vibes.
+- [x] 10-evals — Golden test set plus LLM-as-judge. Shows: measure, not vibes.
 - [ ] 11-tool-calling — Model calls Python functions.
 - [ ] 12-agent-loop — Think, act, observe loop without a framework.
 
