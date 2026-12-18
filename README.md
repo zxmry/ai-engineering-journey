@@ -23,8 +23,8 @@ modern AI work. Each one is small enough to read in a few minutes and run on a l
 | 08 | [Structured output](08-structured-output/) | JSON extraction with validation and retry | ✅ Done |
 | 09 | [RAG](09-rag/) | Answer questions from my notes, with sources | ✅ Done |
 | 10 | [Evals](10-evals/) | Golden test set and LLM-as-judge | ✅ Done |
-| 11 | Tool calling | The model calls Python functions | ⏳ Next |
-| 12 | Agent loop | Think, act, observe, with no framework | ⬜ |
+| 11 | [Tool calling](11-tool-calling/) | The model calls Python functions | ✅ Done |
+| 12 | Agent loop | Think, act, observe, with no framework | ⏳ Next |
 | 13 | LoRA | A small trained adapter changes behaviour | ⬜ |
 | 14 | Quantization | Size and speed against quality | ⬜ |
 | 15 | Prompt injection | Attack and defense | ⬜ |
